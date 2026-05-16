@@ -1,0 +1,22 @@
+{
+  "overview": "A responsive poster generator for the National Conference of CA Students 2026. Users upload their photo, enter their name, crop the image to fit the designated frame, and download a high-quality personalized conference poster ready for Instagram stories.",
+  "features": [
+    "Conference poster template with ICAI branding",
+    "Interactive photo upload and cropping with zoom/drag controls",
+    "Real-time name placement in the poster name banner",
+    "Smart photo placement strictly inside white photo frame",
+    "High-quality PNG download (Instagram story resolution)",
+    "Fully responsive mobile-friendly design"
+  ],
+  "category": "tool",
+  "tags": [
+    "poster",
+    "generator",
+    "conference",
+    "ca-students",
+    "icai",
+    "image-editor",
+    "photo-crop"
+  ],
+  "last_updated": "2026-05-16T14:48:48.274Z"
+}
